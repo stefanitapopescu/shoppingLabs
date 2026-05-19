@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SmartShoppingAssistantLigaAc.Api/SmartShoppingAssistantLigaAc.Api.csproj" />
+  <Project Path="SmartShoppingAssistantLigaAc.BusinessLogic/SmartShoppingAssistantLigaAc.BusinessLogic.csproj" Id="6798cf64-64de-487e-b903-e7e15b2ee037" />
+  <Project Path="SmartShoppingAssistantLigaAc.DataAccess/SmartShoppingAssistantLigaAc.DataAccess.csproj" />
+</Solution>

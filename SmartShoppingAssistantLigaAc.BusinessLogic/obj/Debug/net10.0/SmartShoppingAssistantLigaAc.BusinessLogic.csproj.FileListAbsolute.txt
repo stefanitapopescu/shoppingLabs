@@ -1,0 +1,15 @@
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.deps.json
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.pdb
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.pdb
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.AssemblyInfoInputs.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.AssemblyInfo.cs
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartSho.4DF25CBA.Up2Date
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\refint\SmartShoppingAssistantLigaAc.BusinessLogic.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.BusinessLogic.pdb
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.BusinessLogic\obj\Debug\net10.0\ref\SmartShoppingAssistantLigaAc.BusinessLogic.dll

@@ -1,0 +1,14 @@
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.deps.json
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.runtimeconfig.json
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\bin\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.pdb
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.csproj.AssemblyReference.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.AssemblyInfoInputs.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.AssemblyInfo.cs
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\refint\SmartShoppingAssistantLigaAc.DataAccess.dll
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.pdb
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\SmartShoppingAssistantLigaAc.DataAccess.genruntimeconfig.cache
+C:\Users\popes\Desktop\Netrom\SmartShoppingAssistant\SmartShoppingAssistantLigaAc.DataAccess\obj\Debug\net10.0\ref\SmartShoppingAssistantLigaAc.DataAccess.dll
